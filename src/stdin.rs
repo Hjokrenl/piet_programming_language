@@ -68,12 +68,7 @@ impl Stdin {
     /// Reads next non-whitespace character.
     /// `None` is returned if EOF.
     pub fn read_char(&mut self) -> Option<char> {
-        loop {
-            let next = self.next()?;
-            if !next.is_ascii_whitespace() {
-                return Some(next);
-            }
-        }
+        Option<char>{self.next()}
     }
 
     /// Reads next word.

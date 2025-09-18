@@ -286,7 +286,7 @@ impl Command {
             Command::OutNumber => {
                 if !stack.is_empty() {
                     let x = stack.pop().unwrap();
-                    ip.output(&format!("{}\n", x));
+                    ip.output(&format!("{}", x));
                 }
             }
 
