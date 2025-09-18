@@ -1,7 +1,7 @@
 /target
 .*
 *.pdf
-test_images/
+#test_images/
 Dockerfile
 *.png
 *.jpg
